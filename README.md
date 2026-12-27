@@ -31,7 +31,7 @@ gem install simple_command_line_parser
 
 The command line parser & validation will be done in the same moment when you create the parser object.
 
-As an example, create the a new file,
+As an example, create a new file,
 
 ```
 touch ~/example.rb
@@ -47,7 +47,7 @@ parser = nil
 print "Parse command line... "
 begin
   parser = BlackStack::SimpleCommandLineParser.new(
-    :description => 'This example command would downolad and install a software.', 
+    :description => 'This example command would download and install a software.', 
     :configuration => [{
         :name=>'url', 
         :mandatory=>true, 
@@ -125,7 +125,7 @@ parser = nil
 print "Parse command line... "
 begin
   parser = BlackStack::SimpleCommandLineParser.new(
-    :description => 'This example command would downolad and install a software.', 
+    :description => 'This example command would download and install a software.', 
     :configuration => [{
         :name=>'url', 
         :mandatory=>true, 
@@ -187,7 +187,7 @@ Parse command line... error
 Type mismatch for the command line parameter max_retries.
 ```
 
-If you declare a parameter as a boolean, you can'tsend other value than 'yes' or 'no' in the command line
+If you declare a parameter as a boolean, you can't send other value than 'yes' or 'no' in the command line
 
 ```
 ruby ~/example.rb url=foo.com max_retries=2 check_for_virus=maybe
